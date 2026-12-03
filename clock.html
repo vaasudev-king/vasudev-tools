@@ -17,7 +17,7 @@
     display: flex;           /* enable flexbox */
     justify-content: center; /* center horizontally */
     align-items: center;     /* center vertically */
-    background-color: rgb(100, 255, 100);
+    background-color: var(--mc);
     color: var(--mt);
     transition: background-color .3s ease,
                 color .3s ease;
@@ -117,10 +117,14 @@ input:checked + .slider:before{
     border:2px solid var(--mt);
     border-radius:100px;
     transition:.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--mt);
 }
 
 .aslider:before{
-    content:"🎨";
+   /* content:"🎨";*/
     position:absolute;
     width:33px;
     height:33px;
@@ -190,7 +194,26 @@ input:checked + .slider:before{
 </div>
 <div class="accent-switch" onclick="acc()">
     <label class="accents">
-        <span class="aslider"></span>
+        <span class="aslider">
+            <svg xmlns="http://www.w3.org/2000/svg"
+     width="24" height="24"
+     viewBox="0 0 24 24"
+     fill="none"
+     stroke="currentColor"
+     stroke-width="1.8"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+    <path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0
+             1.4-3.4 1.5 1.5 0 0 1 1.1-2.6h2a3
+             3 0 0 0 3-3c0-5-4-9-9-9Z"/>
+    <g fill="currentColor" stroke="none">
+        <circle cx="7.5" cy="11" r="1"/>
+        <circle cx="10" cy="7" r="1"/>
+        <circle cx="15" cy="7" r="1"/>
+        <circle cx="18" cy="11" r="1"/>
+    </g>
+</svg>
+        </span>
     </label>
 </div>
 <div class="colors" id="colors">
@@ -271,7 +294,6 @@ if(localStorage.accent){
 function acc(){
     document.getElementById("colors").classList.toggle("show");
 }
-      
     </script>
   </body>
 </html>
