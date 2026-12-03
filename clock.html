@@ -49,7 +49,7 @@ body.dark{
     inset:0;
     cursor:pointer;
     background:var(--mc);
-    border:2px solid green;
+    border:2px solid var(--mt);
     border-radius:100px;
     transition:.3s;
 }
@@ -72,7 +72,7 @@ body.dark{
 
 input:checked + .slider{
     background:#333;
-    border-color:#666;
+    /*border-color:#666;*/
 }
 
 input:checked + .slider:before{
@@ -114,7 +114,7 @@ input:checked + .slider:before{
     inset:0;
     cursor:pointer;
     background:var(--mc);
-    border:2px solid green;
+    border:2px solid var(--mt);
     border-radius:100px;
     transition:.3s;
 }
@@ -146,7 +146,7 @@ input:checked + .slider:before{
     padding: 8px;
     border-radius: 30px;
     background: var(--mc);
-    border: 2px solid green;
+    border: 2px solid var(--mt);
     box-shadow: 0 5px 15px rgba(0,0,0,.2);
 
     opacity: 0;
@@ -271,6 +271,7 @@ if(localStorage.accent){
 function acc(){
     document.getElementById("colors").classList.toggle("show");
 }
+      
     </script>
   </body>
 </html>
